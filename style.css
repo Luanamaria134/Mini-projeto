@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #B7D7A8;
+    color: #000000;
+    font-family: "Courier New", monospace;
+    line-height: 1.5;
+}
+
+#topo h1 {
+    margin: 0;
+    
+}
+
+
+#topo {
+    background: #6be048;
+    padding: 36px 24px 26px;
+    border-bottom: 2px solid #333333;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid #000000ac;
+    background: #e4e7e4;
+
+}
+
+.contato {
+    max-width: 1010px;
+    margin: 0 auto 36px;
+    padding: 20px;
+    background: rgb(238, 235, 235);
+    border: 1px solid #dddddd;
+}
+
+.link:hover,
+.link:focus-visible {
+    background: #e3e3e3;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 14px;
+    color: #202020;
+    text-decoration: none;
+    border: 1px solid #333333;
+    background-color: #a5e9a9;
+    
+}
+
+
+.grade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    width: 360px;
+    max-width: 60%;
+    padding: 25px;
+    border: 1px solid #999999;
+    border-radius: 15px;
+    background: #ffffff;
+}
